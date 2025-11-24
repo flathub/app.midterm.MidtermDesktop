@@ -45,4 +45,11 @@
     <release version="0.9.2" date="2021-02-08" />
   </releases>
   <content_rating type="oars-1.1" />
+  <keywords>
+    <keyword>note taking</keyword>
+    <keyword>study aid</keyword>
+    <keyword>flashcard maker</keyword>
+    <keyword>offline notes</keyword>
+    <keyword>note organization</keyword>
+  </keywords>
 </component>
